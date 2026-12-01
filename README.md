@@ -37,8 +37,10 @@ B.Tech Computer Science at JUET Guna (2023–2027). **Open to Software Developme
 
 ## GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=ankiy07&show_icons=true&count_private=true&hide_border=true&bg_color=F7F6F3&title_color=2383E2&text_color=37352F&icon_color=2383E2" height="165" alt="Ankit's GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankiy07&layout=compact&hide_border=true&bg_color=F7F6F3&title_color=2383E2&text_color=37352F" height="165" alt="Top Languages"/>
+<img src="https://github-readme-stats.shion.dev/api?username=ankiy07&show_icons=true&count_private=true&hide_border=true&bg_color=F7F6F3&title_color=2383E2&text_color=37352F&icon_color=2383E2" height="165" alt="Ankit's GitHub stats"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ankiy07&layout=compact&hide_border=true&bg_color=F7F6F3&title_color=2383E2&text_color=37352F" height="165" alt="Top Languages"/>
+
+<img src="https://streak-stats.demolab.com/?user=ankiy07&hide_border=true&background=F7F6F3&ring=2383E2&fire=2383E2&currStreakLabel=37352F&sideLabels=37352F&currStreakNum=37352F&sideNums=37352F&dates=37352F" height="165" alt="Ankit's GitHub streak"/>
 
 ## Let's Connect
 
